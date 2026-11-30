@@ -1,9 +1,9 @@
 # 🌿 xFarm (Working Title)
 
-**A roguelike game built with gdscript**
+**A roguelike game built with gdscript in [Godot Engine](https://godotengine.org/)**
 
 [![Status](https://img.shields.io/badge/Development%20in%20Progress-Yellow)](#current-status)
-[![Engine](https://godotengine.org/)(Godot Engine)](https://godotengine.org/)
+
 
 ---
 
