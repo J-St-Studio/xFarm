@@ -1,5 +1,5 @@
 # 🌿 xFarm (Working Title) 
-**[AI generated README]**
+** // this is an AI generated README file**
 
 **A roguelike game built with gdscript in [Godot Engine](https://godotengine.org/)**
 
