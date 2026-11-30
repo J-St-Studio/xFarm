@@ -1,9 +1,8 @@
 # 🌿 xFarm (Working Title)
 
-**A Next-Generation Rogue-like Survival Experience built from Code.**
+**A roguelike game built with gdscript**
 
 [![Status](https://img.shields.io/badge/Development%20in%20Progress-Yellow)](#current-status)
-[![Genre](https://img.shields.io.io/badge/RogueL-Blue)](https://www.roguelike-genres.com/)
 [![Engine](https://godotengine.org/)(Godot Engine)](https://godotengine.org/)
 
 ---
