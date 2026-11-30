@@ -1,4 +1,4 @@
-# 🌿 xFarm (Working Title)
+# 🌿 xFarm (Working Title) [AI generated README]
 
 **A roguelike game built with gdscript in [Godot Engine](https://godotengine.org/)**
 
