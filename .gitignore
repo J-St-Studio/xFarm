@@ -1,4 +1,4 @@
-# Godot 4+ specific ignores
+\# Godot 4+ specific ignores
 .godot/
 .nomedia
 
@@ -6,8 +6,13 @@
 
 # Godot-specific ignores
 .import/
+godot_llm/
+chorus/
+addons/
+Build/
 export.cfg
 export_credentials.cfg
+export_presets.cfg
 
 # Imported translations (automatically generated from CSV files)
 *.translation
